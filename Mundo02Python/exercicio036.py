@@ -9,10 +9,44 @@ print(f'{"BANCO DIA$":=^40}')
 
 print('Atenção para a entrada de dados a seguir!')
 sleep(0.5)
-imovel = float(input('Valor do imóvel R$'))
-salario = float(input('O salário do comprador: R$'))
-entrada = float(input('O valor de entrada: R$'))
-anos = int(input('Em quantos anos você deseja pagar o emprestimo? '))
+while True:
+    try:
+        imovel = float(input('Valor do imóvel R$'))
+        if imovel <= 0:
+            print('[red]ERRO: Valor não pode ser [0 ou NEGATIVO]![/]')
+        else:
+            break
+    except ValueError:
+            print('[red]ERRO: Valor invalido![/]')
+while True:
+    try:
+        salario = float(input('O salário do comprador: R$'))
+        if salario <= 0:
+            print('[red]ERRO: Valor não pode ser [0 ou NEGATIVO]![/]')
+        else: 
+            break
+    except ValueError:
+            print('[red]ERRO: Valor invalido![/]')
+while True:
+    try:
+        entrada = float(input('O valor de entrada: R$'))
+        if entrada < 0:
+            print('[red]ERRO: Valor não pode ser NEGATIVO![/]')
+        else:
+            break
+    except ValueError:
+        print('[red]ERRO: Valor invalido![/]')
+    
+    
+while True:
+    try: 
+        anos = int(input('Em quantos anos você deseja pagar o emprestimo? '))
+        if anos <= 0:
+            print('[red]ERRO: Tempo não pode ser [0 ou NEGATIVO]![/]')
+        else:
+            break
+    except ValueError:
+         print('[red]ERRO: Valor informado inválido![/]')
 
 limite_parcela = salario * 0.30
 saldo_dev = imovel - entrada
