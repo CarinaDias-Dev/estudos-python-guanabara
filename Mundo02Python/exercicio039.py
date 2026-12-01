@@ -1,11 +1,14 @@
-#Faça um programa que leia o ano de nascimento de um jovem e informe, de acordo com sua idade,
-#se ele ainda vai se alistar ao serviço militar, se esta na hora de se alistar ou se já passou o tempo
-#do alistamento. Seu programa deverá mostrar o tempo que falta ou que passou o prazo.
+'''Faça um programa que leia o ano de nascimento de um jovem e informe, de acordo com sua idade,
+se ele ainda vai se alistar ao serviço militar, se esta na hora de se alistar ou se já passou o tempo
+do alistamento. Seu programa deverá mostrar o tempo que falta ou que passou o prazo.'''
+
 from datetime import date
+from rich import print
+
 atual = date.today().year
 nascimento = int(input('Digite o ano do seu nascimento: '))
-idade = atual -nascimento
-print(f'Você nasceu em \033[1;34m{nascimento}\033[m e tem \033[1;34m{idade}\033[m anos de idade em \033[1;34m{atual}\033[m.')
+idade = atual - nascimento
+print(f'Você nasceu em [blue]{nascimento}[/] e tem \033[1;34m{idade}\033[m anos de idade em \033[1;34m{atual}\033[m.')
 if idade == 18:
     print('Você deve se alistar imediatamente!')
 elif idade > 18:

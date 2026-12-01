@@ -9,7 +9,9 @@ for elemento in expressao:
         else: #Se a lista estiver vazia quando tiver um ')' quer dizer que existe um parágrafo sobresalente e então será incluido na lista a fim de indicar que esse não achou o seu par.
             lista.append(')')
             break
+        
 #Verificação final. Se a lista estiver vazia é sinal de que todos os '(' encontraram o seu par ')'. Concluimos então que a expressão é válida. Caso contrário, a expressão é considerada inválida.
+
 if len(lista) == 0:
     print('Sua expressão esta válida.')
 else:
